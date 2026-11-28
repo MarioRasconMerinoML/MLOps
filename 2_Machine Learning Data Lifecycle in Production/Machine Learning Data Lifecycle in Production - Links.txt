@@ -1,0 +1,86 @@
+Machine Learning Data Lifecycle in Production - Links
+
+https://cd.foundation/blog/2020/02/11/announcing-the-cd-foundation-mlops-sig/
+https://medium.com/@karpathy/software-2-0-a64152b37c35
+https://pair.withgoogle.com/chapter/data-collection/
+https://developers.google.com/machine-learning/guides/rules-of-ml
+
+https://ai.googleblog.com/2018/09/introducing-inclusive-images-competition.html
+https://www.elastic.co/logstash
+https://www.fluentd.org/
+https://cloud.google.com/logging/
+https://aws.amazon.com/elasticsearch-service/
+https://azure.microsoft.com/en-us/services/monitor/
+https://blog.tensorflow.org/2018/09/introducing-tensorflow-data-validation.html
+
+https://en.wikipedia.org/wiki/Chebyshev_distance
+
+http://arxiv.org/abs/2010.02013
+http://arxiv.org/abs/2011.09926
+https://papers.nips.cc/paper/2015/file/86df7dcfd896fcaf2674f757a2463eba-Paper.pdf
+
+Wk2
+https://developers.google.com/machine-learning/crash-course/representation/feature-engineering
+https://pair-code.github.io/facets/
+http://projector.tensorflow.org/
+https://www.tensorflow.org/tfx/guide#tfx_pipelines
+https://ai.googleblog.com/2017/02/preprocessing-for-machine-learning-with.html
+
+Wk3
+https://dvc.org/
+8https://git-lfs.github.com/
+ata Versioning:
+
+https://dvc.org/
+
+https://git-lfs.github.com/
+
+ML Metadata:
+
+https://www.tensorflow.org/tfx/guide/mlmd#data_model
+
+https://www.tensorflow.org/tfx/guide/understanding_custom_components
+
+Chicago taxi trips data set: 
+
+https://data.cityofchicago.org/Transportation/Taxi-Trips/wrvz-psew/data
+
+https://archive.ics.uci.edu/ml/datasets/covertype
+
+Feast:
+
+https://cloud.google.com/blog/products/ai-machine-learning/introducing-feast-an-open-source-feature-store-for-machine-learning
+
+https://github.com/feast-dev/feast
+
+https://blog.gojekengineering.com/feast-bridging-ml-models-and-data-efd06b7d1644
+
+Wk4
+Hand Labeling
+https://twitter.com/jeffdean/status/1106325994913189888?lang=en
+
+Weak supervision
+https://dawn.cs.stanford.edu/2017/07/16/weak-supervision/
+
+Snorkel
+https://www.snorkel.org/
+
+How do you get more data?
+https://ai.googleblog.com/2018/06/improving-deep-learning-performance.html
+
+Advanced Techniques
+https://github.com/google-research/uda
+
+Images in tensorflow
+
+CIFAR-10
+
+https://www.cs.toronto.edu/~kriz/cifar.html
+
+https://www.tensorflow.org/datasets/catalog/cifar10
+
+Weather dataset
+https://www.bgc-jena.mpg.de/wetter/
+
+Human Activity Recognition
+https://www.cis.fordham.edu/wisdm/dataset.php
