@@ -1,0 +1,18 @@
+Deploying Machine Learning Models in Production - Links 
+
+https://github.com/https-deeplearning-ai/machine-learning-engineering-for-production-public
+
+To clone the repo, use the following command:
+
+git clone https://github.com/https-deeplearning-ai/machine-learning-engineering-for-production-public.git
+
+or for cloning via SSH use:
+
+git clone git@github.com:https-deeplearning-ai/machine-learning-engineering-for-production-public.git
+Also, there might be some updates to the course content occasionally so it's best to do a git pull in your 
+local clone once in a while (especially when starting a new exercise). This will ensure that you have the latest version of the files.
+
+https://github.com/https-deeplearning-ai/machine-learning-engineering-for-production-public/blob/main/course4/week1-ungraded-labs/C4_W1_Lab_1_Docker_Intro.md
+
+
+https://hub.docker.com/
